@@ -1,0 +1,59 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /**t test and nonparametric comparison**/
+5
+6          /**two sample t test**/
+7          data response;
+8          input group $ time;
+9          datalines;
+20         ;
+NOTE: DATA WORK.RESPONSE
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: The data set WORK.RESPONSE has 10 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+21         proc ttest data = response;
+22         title 't-test1';
+23         class group;
+24         var time;
+25         run;
+NOTE: PROC TTEST data=WORK.RESPONSE
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+26
+27         proc univariate data = response normal;
+28         title 't-test2';
+29         class group;
+30         var time;
+31         run;
+NOTE: PROC UNIVARIATE
+32
+33         /**wilcoxon rank sum test**/
+34         data tumor;
+35         input group $ mass @@;
+36         datalines;
+39         ;
+NOTE: DATA WORK.TUMOR
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.TUMOR has 9 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+40         proc npar1way data=tumor wilcoxon;
+41         title 'nonparametric test';
+42         class group;
+43         var mass;
+44         exact wilcoxon;
+45         run;
+NOTE: PROC NPAR1WAY data=WORK.TUMOR
+

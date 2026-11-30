@@ -1,0 +1,99 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /**format of output**/
+5          data sales;
+6          input name $ 1-11 class @15 datereturned mmddyy10. candytype $
+7          quantity;
+8          profit = quantity * 1.25;
+9          /**format datereturned date9. profit dollar6.2;**/
+10         datalines;
+16         ;
+NOTE: DATA WORK.SALES
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: The data set WORK.SALES has 5 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+17         proc print data = sales;
+18         var name datereturned candytype profit;
+19         format datereturned date9. profit dollar6.2;
+20         title 'candy sale data using formates';
+21         run;
+NOTE: PROC PRINT data=WORK.SALES
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables
+22
+23
+24
+25         /**summarizing by using proc means**/
+26         /**not only the average**/
+27         data sales;
+28         input customerid $ @9 saledate mmddyy10. petunia snapdragon marigold;
+29         month = month(saledate);
+30         datalines;
+36         ;
+NOTE: DATA WORK.SALES
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: The data set WORK.SALES has 5 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+37         proc sort data = sales;
+38         by month;
+39         proc means data = sales;
+NOTE: PROC SORT data=WORK.SALES
+
+NOTE: There were 5 observations read from the data set WORK.SALES.
+NOTE: The data set WORK.SALES has 5 observations and 6 variables.
+NOTE: PROC SORT statement used.
+40         by month;
+41         var petunia snapdragon marigold;
+42         title 'summary of flower sales by month';
+43         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+44
+45         /**Summary statistics**/
+46         data sales;
+47         input customerid $ @9 saledate mmddyy10. petunia snapdragon marigold;
+48         month = month(saledate);
+49         datalines;
+55         ;
+NOTE: DATA WORK.SALES
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: The data set WORK.SALES has 5 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+56         proc sort data = sales;
+57         by customerid;
+58         proc means noprint data = sales;
+NOTE: PROC SORT data=WORK.SALES
+
+NOTE: There were 5 observations read from the data set WORK.SALES.
+NOTE: The data set WORK.SALES has 5 observations and 6 variables.
+NOTE: PROC SORT statement used.
+59         by customerid;
+60         var petunia snapdragon marigold;
+61         output out = totals mean(petunia snapdragon marigold)
+62         = meanpetunia meansnapdragon meanmarigold
+63         sum(petunia snapdragon marigold) = petunia snapdragon marigold;
+64
+65         proc print data = totals;
+NOTE: PROC MEANS
+NOTE: Output dataset WORK.TOTALS has 4 observations and 9 variables.
+NOTE: PROC MEANS statement used.
+66         title 'sum of flower data over customer id';
+67         format meanpetunia meansnapdragon meanmarigold 3.;
+68         run;
+NOTE: PROC PRINT data=WORK.TOTALS
+
+NOTE: PROC PRINT completed: 4 observations printed, 9 variables

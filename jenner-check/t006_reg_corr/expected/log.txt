@@ -1,0 +1,59 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /**Linear Regression and Correlation Analysis**/
+5          data cars;
+6          input x y;
+7          datalines;
+17         ;
+18         run;
+NOTE: DATA WORK.CARS
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: The data set WORK.CARS has 9 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+19
+20         proc reg data = cars;
+21         model y=x;
+22         run;
+23
+24         /**Company data**/
+25         data company;
+NOTE: PROC REG data=WORK.CARS
+
+NOTE: PROC REG: processed 1 job(s) in batch
+26         input x y;
+27         datalines;
+36         ;
+37         run;
+NOTE: DATA WORK.COMPANY
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: The data set WORK.COMPANY has 8 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+38
+39         proc corr data = company outp = corr;
+40         var x y;
+41         run;
+NOTE: PROC CORR data=WORK.COMPANY
+
+NOTE: Output dataset written to: WORK.CORR
+42         proc reg data=company alpha = .01;
+43         model y = x;
+44         run;
+NOTE: PROC REG data=WORK.COMPANY
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: ./ods_output/reg_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics1.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals1.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot1.svg

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_two_sample_npar1way",
+  "source_file": "Two-Sample T-Tests, Group Comparisons, and Nonparametric Tests.sas",
+  "source_blob_sha": "17f58e32b5be1017c349c146cbcbcfe76bd99c19",
+  "source_commit": "c1d7381f5dd203eacf03123b16b385c8ea410bef",
+  "notes": "Unmodified copy of the script; autoexec caps rows at 100."
+}

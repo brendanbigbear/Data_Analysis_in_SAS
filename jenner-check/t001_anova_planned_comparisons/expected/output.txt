@@ -1,0 +1,73 @@
+                                                 anova of reading data             06:49 Monday, November 30, 2026     1
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              group            3  x y z   
+
+                                         Number of Observations Read        15
+                                         Number of Observations Used        15
+
+                                               Dependent Variable: words
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    group                    2     215613.3333     107806.6667      16.78     0.0003
+                    Error                   12      77080.0000       6423.3333
+                    Corrected Total         14     292693.3333
+
+                                  R-Square: 0.7367  Root MSE: 80.1457  Mean: 617.3333
+
+
+                                   Level of                ----------words----------
+                                   group                 N         Mean      Std Dev
+
+                                   x                     5     786.0000     113.9298
+                                   y                     5     518.0000      54.0370
+                                   z                     5     548.0000      58.0517
+
+
+
+                                                  planned comparisons              06:49 Monday, November 30, 2026     2
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              group            3  x y z   
+
+                                         Number of Observations Read        15
+                                         Number of Observations Used        15
+
+                                                   The GLM Procedure
+                                               Dependent Variable: words                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2     215613.3333  107806.6667     16.78    0.0003
+                       Error                  12      77080.0000    6423.3333                    
+                       Corrected Total        14     292693.3333                                 
+
+                                       R-Square  Coeff Var  Root MSE  words Mean
+                                       --------  ---------  --------  ----------
+                                       0.736653   12.98256  80.14570    617.3333
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            group            2  215613.3333  107806.6667     16.78    0.0003
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            group            2  215613.3333  107806.6667     16.78    0.0003
+
+                                                   Contrast Results                           
+
+                         Contrast             DF  Contrast SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         x vs. y and z         1  213363.3333  213363.3333     33.22    <.0001
+                         y vs. z               1    2250.0000    2250.0000      0.35    0.5649
+

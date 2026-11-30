@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-11-30T06:50:36.660292Z",
+  "_captured_run_id": "r_b3846edc2bab4a9b95365bb74344d35e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

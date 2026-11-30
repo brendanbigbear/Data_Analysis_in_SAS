@@ -1,0 +1,27 @@
+                                                   The Jenner System               06:49 Monday, November 30, 2026     1
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          Protein          2  High Low        
+                                          Source           3  Beef Cereal Pork
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                            Dependent Variable: weight_gain
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Protein                  1       3168.2667       3168.2667      14.77     0.0003
+                    Source                   2        266.5333        133.2667       0.62     0.5411
+                    Protein*Source           2       1178.1333        589.0667       2.75     0.0732
+                    Error                   54      11586.0000        214.5556
+                    Corrected Total         59      16198.9333
+
+                                   R-Square: 0.2848  Root MSE: 14.6477  Mean: 87.8667
+
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_two_way_anova_weight_gain",
+  "source_file": "Two-Way ANOVA for Weight Gain.sas",
+  "source_blob_sha": "63277a13ad9cba2c3aea404caae4017bb6529dcb",
+  "source_commit": "c1d7381f5dd203eacf03123b16b385c8ea410bef",
+  "notes": "Unmodified copy of the script; autoexec caps rows at 100."
+}
