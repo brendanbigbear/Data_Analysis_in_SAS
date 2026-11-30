@@ -1,0 +1,72 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /**one sample t test**/
+5          data htwt;
+6          input subject gender $ height weight;
+7          diff = height-68;
+8          /**H0: height = 68**/
+9          /** either or H0: diff = 0**/
+10         datalines;
+19         ;
+20         run;
+NOTE: DATA WORK.HTWT
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: The data set WORK.HTWT has 8 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+21
+22         /**1. proc means**/
+23         proc means data = htwt;
+24         title 'simple descriptive statistics';
+25         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+26         proc means data = htwt;
+27         var height;
+28         title 'simple descriptive statistics for height';
+29         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+30         proc means data = htwt t prt;
+31         var diff;
+32         title 'one sample t test whether the average height is 68 inches';
+33         title2 'that is, whether diff equals to 0';
+34         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+35         proc means data = htwt n mean stderr t prt maxdec=2;
+36         var diff;
+37         title 'one sample t test with more options';
+38         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+39
+40         /**2. proc ttest**/
+41         proc ttest data=htwt;
+42         var diff;
+43         run;
+NOTE: PROC TTEST data=WORK.HTWT
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+44
+45         /**3. proc univariate**/
+46         proc univariate data=htwt;
+47         var diff;
+48         title 'more descriptive statistics and one sample t test';
+49         run;
+NOTE: PROC UNIVARIATE
+50
+51         proc univariate data=htwt normal plot;
+52         var diff;
+53         title 'normality tests and plots';
+54         run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_plots_diff.svg

@@ -1,0 +1,203 @@
+                                             simple descriptive statistics         06:49 Monday, November 30, 2026     1
+
+                                                  The MEANS Procedure
+
+                     Variable    N            Mean         Std Dev         Minimum         Maximum
+                     -----------------------------------------------------------------------------
+                     subject     8       4.5000000       2.4494897       1.0000000       8.0000000
+                     height      8      66.6250000       3.6228442      61.0000000      72.0000000
+                     weight      8     154.8750000      42.4447119      99.0000000     220.0000000
+                     diff        8      -1.3750000       3.6228442      -7.0000000       4.0000000
+                     -----------------------------------------------------------------------------
+
+
+                                        simple descriptive statistics for height                                       2
+                                                                                   06:49 Monday, November 30, 2026
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : height
+
+                           N            Mean         Std Dev         Minimum         Maximum
+                           -----------------------------------------------------------------
+                           8      66.6250000       3.6228442      61.0000000      72.0000000
+                           -----------------------------------------------------------------
+
+
+                               one sample t test whether the average height is 68 inches                               3
+                                                                                   06:49 Monday, November 30, 2026
+                                           that is, whether diff equals to 0
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : diff
+
+                                                   t Value        Pr > |t|
+                                              ----------------------------
+                                                -1.0734901       0.3186573
+                                              ----------------------------
+
+
+                                          one sample t test with more options      06:49 Monday, November 30, 2026     4
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : diff
+
+                           N            Mean       Std Error         t Value        Pr > |t|
+                           -----------------------------------------------------------------
+                           8           -1.38            1.28           -1.07            0.32
+                           -----------------------------------------------------------------
+
+
+                                          one sample t test with more options      06:49 Monday, November 30, 2026     5
+
+                                                  The TTEST Procedure
+                                                    Variable:  diff
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                      8   -1.3750    3.6228    1.2809   -7.0000    4.0000
+
+                                            95% CL Mean                  95% CL Std Dev
+                                   Mean     Lower     Upper   Std Dev     Lower     Upper
+                               --------  --------  --------  --------  --------  --------
+                                -1.3750   -4.4038    1.6538    3.6228    2.3953    7.3735
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                     7     -1.07    0.3187
+
+
+                                   more descriptive statistics and one sample t test                                   6
+                                                                                   06:49 Monday, November 30, 2026
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  diff
+
+                                                        Moments
+
+                            N                           8    Sum Weights                  8
+                            Mean                   -1.375    Sum Observations           -11
+                            Std Deviation      3.62284419    Variance                13.125
+                            Skewness           -0.1250568    Kurtosis              -0.61593
+                            Uncorrected SS            107    Corrected SS            91.875
+                            Coeff Variation    -263.47958    Std Error Mean      1.28086885
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     -1.37500     Std Deviation            3.62284
+                                 Median   -1.00000     Variance                13.12500
+                                 Mode      0.00000     Range                   11.00000
+                                                       Interquartile Range      5.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -1.07349    Pr > |t|    0.3187
+                                    Sign           M        -1    Pr >= |M|   0.6875
+                                    Signed Rank    S        -5    Pr >= |S|   0.3438
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           4
+                                                99%                4
+                                                95%                4
+                                                90%                4
+                                                75% Q3             1
+                                                50% Median        -1
+                                                25% Q1            -4
+                                                10%               -7
+                                                5%                -7
+                                                1%                -7
+                                                0% Min            -7
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               -7         2        -2         8
+                                               -5         3         0         1
+                                               -3         6         0         5
+                                               -2         8         2         4
+                                                0         5         4         7
+
+
+                                               normality tests and plots           06:49 Monday, November 30, 2026     7
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  diff
+
+                                                        Moments
+
+                            N                           8    Sum Weights                  8
+                            Mean                   -1.375    Sum Observations           -11
+                            Std Deviation      3.62284419    Variance                13.125
+                            Skewness           -0.1250568    Kurtosis              -0.61593
+                            Uncorrected SS            107    Corrected SS            91.875
+                            Coeff Variation    -263.47958    Std Error Mean      1.28086885
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     -1.37500     Std Deviation            3.62284
+                                 Median   -1.00000     Variance                13.12500
+                                 Mode      0.00000     Range                   11.00000
+                                                       Interquartile Range      5.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -1.07349    Pr > |t|    0.3187
+                                    Sign           M        -1    Pr >= |M|   0.6875
+                                    Signed Rank    S        -5    Pr >= |S|   0.3438
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.983986    Pr < W       0.9799
+                              Kolmogorov-Smirnov    D     0.147855    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.020541    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.137865    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           4
+                                                99%                4
+                                                95%                4
+                                                90%                4
+                                                75% Q3             1
+                                                50% Median        -1
+                                                25% Q1            -4
+                                                10%               -7
+                                                5%                -7
+                                                1%                -7
+                                                0% Min            -7
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               -7         2        -2         8
+                                               -5         3         0         1
+                                               -3         6         0         5
+                                               -2         8         2         4
+                                                0         5         4         7
+

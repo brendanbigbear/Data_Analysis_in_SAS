@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_chisq",
+  "source_file": "Counting, Frequency Analysis, and Chi-Square Tests.sas",
+  "source_blob_sha": "8b6ee8cc90a8a5af55785ec65905f66bc9af6381",
+  "source_commit": "c1d7381f5dd203eacf03123b16b385c8ea410bef",
+  "notes": "Unmodified copy of the script; autoexec caps rows at 100."
+}

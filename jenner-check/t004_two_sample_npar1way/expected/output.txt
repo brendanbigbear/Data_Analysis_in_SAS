@@ -1,0 +1,212 @@
+                                                        t-test1                    06:49 Monday, November 30, 2026     1
+
+                                                  The TTEST Procedure
+                                                    Variable:  time
+
+                 group       Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 c                                 5   88.6000    7.3007    3.2650   80.0000   98.0000
+                 t                                 5     101.6    2.0736    0.9274   99.0000     104.0
+                 Diff (1-2)  Pooled                   -13.0000    5.3666    3.3941                    
+                 Diff (1-2)  Satterthwaite            -13.0000              3.3941                    
+
+                                                         95% CL Mean                  95% CL Std Dev
+                 group       Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 c                           88.6000   79.5350   97.6650    7.3007    4.3741   20.9789
+                 t                             101.6   99.0252     104.2    2.0736    1.2424    5.9587
+                 Diff (1-2)  Pooled         -13.0000  -20.8268   -5.1732    5.3666    3.6249   10.2811
+                 Diff (1-2)  Satterthwaite  -13.0000  -21.9317   -4.0683                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal             8     -3.83    0.0050
+                                 Satterthwaite  Unequal      4.6412     -3.83    0.0141
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         4         4     12.40    0.0318
+
+
+                                                        t-test2                    06:49 Monday, November 30, 2026     2
+
+                        group=c
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  time
+
+                                                        Moments
+
+                            N                           5    Sum Weights                  5
+                            Mean                     88.6    Sum Observations           443
+                            Std Deviation       7.3006849    Variance                  53.3
+                            Skewness           0.11153185    Kurtosis            -1.5601801
+                            Uncorrected SS          39463    Corrected SS             213.2
+                            Coeff Variation    8.24005068    Std Error Mean      3.26496554
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     88.60000     Std Deviation            7.30068
+                                 Median   89.00000     Variance                53.30000
+                                 Mode           .      Range                   18.00000
+                                                       Interquartile Range     10.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  27.13658    Pr > |t|    <.0001
+                                    Sign           M       2.5    Pr >= |M|   0.0625
+                                    Signed Rank    S       7.5    Pr >= |S|   0.0625
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.969518    Pr < W       0.8721
+                              Kolmogorov-Smirnov    D     0.178474    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.024390    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.172464    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max          98
+                                                99%               98
+                                                95%               98
+                                                90%               98
+                                                75% Q3            93
+                                                50% Median        89
+                                                25% Q1            83
+                                                10%               80
+                                                5%                80
+                                                1%                80
+                                                0% Min            80
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               80         1        80         1
+                                               83         3        83         3
+                                               89         5        89         5
+                                               93         2        93         2
+                                               98         4        98         4
+
+
+                        group=t
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  time
+
+                                                        Moments
+
+                            N                           5    Sum Weights                  5
+                            Mean                    101.6    Sum Observations           508
+                            Std Deviation      2.07364414    Variance                   4.3
+                            Skewness           -0.2355139    Kurtosis            -1.9632234
+                            Uncorrected SS          51630    Corrected SS              17.2
+                            Coeff Variation    2.04098832    Std Error Mean      0.92736185
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     101.6000     Std Deviation            2.07364
+                                 Median   102.0000     Variance                 4.30000
+                                 Mode           .      Range                    5.00000
+                                                       Interquartile Range      3.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  109.5581    Pr > |t|    <.0001
+                                    Sign           M       2.5    Pr >= |M|   0.0625
+                                    Signed Rank    S       7.5    Pr >= |S|   0.0625
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.952351    Pr < W       0.7540
+                              Kolmogorov-Smirnov    D     0.179821    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.031987    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.206799    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max         104
+                                                99%              104
+                                                95%              104
+                                                90%              104
+                                                75% Q3           103
+                                                50% Median       102
+                                                25% Q1           100
+                                                10%               99
+                                                5%                99
+                                                1%                99
+                                                0% Min            99
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               99         4        99         4
+                                              100         1       100         1
+                                              102         5       102         5
+                                              103         2       103         2
+                                              104         3       104         3
+
+
+                                                   nonparametric test              06:49 Monday, November 30, 2026     3
+
+                                                 The NPAR1WAY Procedure
+                                     Wilcoxon Scores (Rank Sums) for Variable mass                   
+                                              Classified by Variable group                           
+
+                   group            N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+                   --------  --------  -------------  -----------------  ----------------  ----------
+                   a                5        33.0000            25.0000            4.0654      6.6000
+                   b                4        12.0000            20.0000            4.0654      3.0000
+
+                                           Average scores were used for ties.
+
+                                                Wilcoxon Two-Sample Test          
+
+                                      Statistic                              Value
+                                      ----------------------------------  --------
+                                      Statistic (S)                        12.0000
+                                      Z                                    -1.8448
+                                      One-Sided Pr < Z                      0.0325
+                                      Two-Sided Pr > |Z|                    0.0651
+                                      t Approximation One-Sided Pr < Z      0.0511
+                                      t Approximation Two-Sided Pr > |Z|    0.1023
+                                      Exact One-Sided Pr <= S               0.0317
+                                      Exact Two-Sided Pr >= |S - Mean|      0.0635
+
+                                       Z includes a continuity correction of 0.5.
+
+                                                  Kruskal-Wallis Test   
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square         3.8723
+                                               DF                      1
+                                               Pr > Chi-Square    0.0491
+

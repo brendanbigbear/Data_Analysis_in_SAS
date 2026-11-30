@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_means_by_output",
+  "source_file": "Output Formatting and Data Summarization.sas",
+  "source_blob_sha": "ba5f3ac76a2a79cc7af05305d1ba6e8403748250",
+  "source_commit": "c1d7381f5dd203eacf03123b16b385c8ea410bef",
+  "notes": "Unmodified copy of the script; autoexec caps rows at 100."
+}

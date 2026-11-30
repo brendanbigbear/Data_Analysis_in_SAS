@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_one_sample_ttest",
+  "source_file": "One-Sample T-Test and Descriptive Statistics.sas",
+  "source_blob_sha": "d3592e91bb6453dbf30729b5c43e39a914219641",
+  "source_commit": "c1d7381f5dd203eacf03123b16b385c8ea410bef",
+  "notes": "Unmodified copy of the script; autoexec caps rows at 100."
+}
